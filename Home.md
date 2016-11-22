@@ -1,4 +1,4 @@
-Welcome to the project2 wiki!
+# Social Collaboration website
 
 
 
